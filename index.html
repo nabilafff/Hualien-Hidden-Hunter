@@ -544,6 +544,225 @@
                 margin-left: 3px;
             }
 
+            .wrap {
+                background: #0a0a08;
+                color: #e8e4dc;
+                font-family: "DM Sans", sans-serif;
+                padding: 0 60px 0;
+            }
+            .sec {
+                border-top: 1px solid rgba(255, 255, 255, 0.07);
+            }
+            .label {
+                font-size: 10px;
+                letter-spacing: 0.28em;
+                text-transform: uppercase;
+                color: #c8102e;
+                margin-bottom: 14px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .label::before {
+                content: "";
+                width: 22px;
+                height: 1px;
+                background: #c8102e;
+            }
+            .title {
+                font-family: "Playfair Display", serif;
+                font-size: clamp(32px, 4vw, 50px);
+                font-weight: 400;
+                color: #fff;
+                line-height: 1.1;
+                margin-bottom: 48px;
+            }
+            .title em {
+                font-style: italic;
+                color: #d4a843;
+            }
+            .grid-2 {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+            .card {
+                background: #111109;
+                border: 1px solid rgba(255, 255, 255, 0.07);
+                padding: 32px;
+            }
+            .card-label {
+                font-size: 10px;
+                letter-spacing: 0.22em;
+                text-transform: uppercase;
+                color: #d4a843;
+                margin-bottom: 14px;
+            }
+            .card h3 {
+                font-family: "Playfair Display", serif;
+                font-size: 18px;
+                font-weight: 400;
+                color: #fff;
+                margin-bottom: 14px;
+            }
+            .card p {
+                font-size: 14px;
+                line-height: 1.75;
+                color: rgba(232, 228, 220, 0.55);
+            }
+            .tag-row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                margin-top: 16px;
+            }
+            .tag {
+                font-size: 11px;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                padding: 5px 12px;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                color: rgba(232, 228, 220, 0.5);
+            }
+            .tag.red {
+                border-color: rgba(200, 16, 46, 0.4);
+                color: rgba(200, 16, 46, 0.7);
+            }
+            .tag.gold {
+                border-color: rgba(212, 168, 67, 0.4);
+                color: rgba(212, 168, 67, 0.7);
+            }
+            .sponsor-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2px;
+                margin-top: 0;
+            }
+            .sponsor-cat {
+                background: #111109;
+                padding: 28px 28px 28px;
+                border-left: 2px solid #c8102e;
+            }
+            .sponsor-cat-label {
+                font-size: 9px;
+                letter-spacing: 0.25em;
+                text-transform: uppercase;
+                color: #c8102e;
+                margin-bottom: 10px;
+            }
+            .sponsor-cat h4 {
+                font-family: "Playfair Display", serif;
+                font-size: 16px;
+                font-weight: 400;
+                color: #fff;
+                margin-bottom: 10px;
+            }
+            .sponsor-cat p {
+                font-size: 13px;
+                line-height: 1.7;
+                color: rgba(232, 228, 220, 0.45);
+            }
+            .sponsor-names {
+                margin-top: 12px;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+            .sname {
+                font-size: 11px;
+                padding: 3px 10px;
+                background: rgba(200, 16, 46, 0.08);
+                border: 1px solid rgba(200, 16, 46, 0.2);
+                color: rgba(200, 16, 46, 0.6);
+            }
+            .cta {
+                background: #111109;
+                border: 1px solid rgba(255, 255, 255, 0.07);
+                padding: 60px;
+                display: grid;
+                grid-template-columns: 1fr auto;
+                gap: 48px;
+                align-items: center;
+                margin-top: 80px;
+            }
+            .cta-text .eyebrow {
+                font-size: 10px;
+                letter-spacing: 0.28em;
+                text-transform: uppercase;
+                color: #d4a843;
+                margin-bottom: 16px;
+            }
+            .cta-text h3 {
+                font-family: "Playfair Display", serif;
+                font-size: clamp(22px, 3vw, 34px);
+                font-weight: 400;
+                color: #fff;
+                line-height: 1.2;
+                margin-bottom: 16px;
+            }
+            .cta-text p {
+                font-size: 14px;
+                line-height: 1.75;
+                color: rgba(232, 228, 220, 0.5);
+                max-width: 480px;
+            }
+            .cta-action {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                align-items: flex-end;
+            }
+            .btn-primary {
+                padding: 14px 28px;
+                background: #c8102e;
+                border: none;
+                color: #fff;
+                font-family: "DM Sans", sans-serif;
+                font-size: 12px;
+                font-weight: 500;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                cursor: pointer;
+                white-space: nowrap;
+                clip-path: polygon(
+                    0 0,
+                    calc(100% - 10px) 0,
+                    100% 10px,
+                    100% 100%,
+                    10px 100%,
+                    0 calc(100% - 10px)
+                );
+                transition: background 0.2s;
+            }
+            .btn-primary:hover {
+                background: #8a0b1f;
+            }
+            .btn-sec {
+                padding: 13px 28px;
+                background: transparent;
+                border: 1px solid rgba(255, 255, 255, 0.15);
+                color: rgba(232, 228, 220, 0.6);
+                font-family: "DM Sans", sans-serif;
+                font-size: 12px;
+                font-weight: 400;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                cursor: pointer;
+                white-space: nowrap;
+                transition:
+                    border-color 0.2s,
+                    color 0.2s;
+            }
+            .btn-sec:hover {
+                border-color: rgba(255, 255, 255, 0.35);
+                color: #fff;
+            }
+            .divline {
+                height: 1px;
+                background: rgba(200, 16, 46, 0.25);
+                margin: 0;
+            }
+
             /* ── FOOTER ── */
             footer {
                 border-top: 1px solid rgba(255, 255, 255, 0.06);
@@ -867,6 +1086,167 @@
                             src="https://drive.google.com/file/d/1XJmUzmr3AFLUCLQLSRYK_GMeZRja7yEA/preview"
                             allowfullscreen
                         ></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEMOGRAPHICS SECTION -->
+        <section class="section" id="demographics">
+            <div class="sec">
+                <div class="label">Who We Reach</div>
+                <h2 class="title">Target <em>Demographics</em></h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <div class="card-label">Primary Audience</div>
+                        <h3>18 – 35 · Gen Z &amp; Millennials</h3>
+                        <p>
+                            Solo travelers, backpackers, culture enthusiasts,
+                            eco-tourists, and indie adventure seekers — viewers
+                            who value authentic, immersion-based travel over
+                            commercial tourism.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag red">Solo Travel</span>
+                            <span class="tag red">Backpacker</span>
+                            <span class="tag red">Eco-Tourist</span>
+                            <span class="tag red">Indie Adventure</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-label">Geographic Focus</div>
+                        <h3>Global &amp; Domestic</h3>
+                        <p>
+                            International travelers visiting Taiwan looking for
+                            unique local experiences, plus domestic Taiwanese
+                            youth rediscovering Hualien beyond standard spots
+                            like Taroko Gorge.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag gold">International Visitors</span>
+                            <span class="tag gold">Taiwanese Youth</span>
+                            <span class="tag gold">Asia-Pacific</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-label">Psychographics</div>
+                        <h3>Values &amp; Mindset</h3>
+                        <p>
+                            Cares about sustainability, local businesses, and
+                            indigenous cultural preservation. Active on YouTube,
+                            Instagram, and TikTok — searching for hidden gems
+                            and aesthetic travel content.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">Sustainability</span>
+                            <span class="tag">Local Business</span>
+                            <span class="tag">Indigenous Culture</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-label">Language &amp; Platform</div>
+                        <h3>Multilingual Reach</h3>
+                        <p>
+                            English audio and subtitles to reach a global
+                            audience, with local Mandarin and indigenous
+                            Taiwanese hooks for deeper cultural immersion and
+                            community connection.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">YouTube</span>
+                            <span class="tag">Instagram</span>
+                            <span class="tag">TikTok</span>
+                            <span class="tag gold">EN / 中文</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPONSORS SECTION -->
+        <section class="section" id="sponsors">
+            <div class="sec">
+                <div class="label">Work With Us</div>
+                <h2 class="title">Potential <em>Sponsors</em></h2>
+                <div class="sponsor-grid">
+                    <div class="sponsor-cat">
+                        <div class="sponsor-cat-label">Category 01</div>
+                        <h4>Tourism &amp; Government</h4>
+                        <p>
+                            Funding programs for creators promoting sustainable
+                            tourism and indigenous cultural heritage globally.
+                        </p>
+                        <div class="sponsor-names">
+                            <span class="sname"
+                                >Taiwan Tourism Administration</span
+                            >
+                            <span class="sname">Hualien County Gov</span>
+                            <span class="sname"
+                                >Council of Indigenous Peoples</span
+                            >
+                        </div>
+                    </div>
+                    <div class="sponsor-cat">
+                        <div class="sponsor-cat-label">Category 02</div>
+                        <h4>Hospitality &amp; Travel</h4>
+                        <p>
+                            Brand awareness with eco-friendly,
+                            millennial-focused accommodations and travel
+                            platforms for "hidden gem" itineraries.
+                        </p>
+                        <div class="sponsor-names">
+                            <span class="sname">Klook</span>
+                            <span class="sname">KKday</span>
+                            <span class="sname">TripAdvisor</span>
+                            <span class="sname">Eco-Resorts</span>
+                        </div>
+                    </div>
+                    <div class="sponsor-cat">
+                        <div class="sponsor-cat-label">Category 03</div>
+                        <h4>Outdoor &amp; Apparel</h4>
+                        <p>
+                            Gear sponsorships aligned with our rugged,
+                            adventure-focused visual identity and active
+                            audience.
+                        </p>
+                        <div class="sponsor-names">
+                            <span class="sname">Patagonia</span>
+                            <span class="sname">The North Face</span>
+                            <span class="sname">Decathlon Taiwan</span>
+                        </div>
+                    </div>
+                    <div class="sponsor-cat">
+                        <div class="sponsor-cat-label">Category 04</div>
+                        <h4>Camera &amp; Tech</h4>
+                        <p>
+                            Equipment sponsorships and product placements for
+                            high-quality, fast-paced travel filmmaking.
+                        </p>
+                        <div class="sponsor-names">
+                            <span class="sname">GoPro</span>
+                            <span class="sname">DJI</span>
+                            <span class="sname">Sony Taiwan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta">
+                    <div class="cta-text">
+                        <div class="eyebrow">Let's Collaborate</div>
+                        <h3>
+                            Reach adventurous travelers<br />and
+                            <em>culture seekers</em>
+                        </h3>
+                        <p>
+                            Are you a brand, local business, or tourism board
+                            looking to connect with an audience that cares about
+                            authentic exploration? Contact us for sponsorships,
+                            media kits, or custom content creation.
+                        </p>
+                    </div>
+                    <div class="cta-action">
+                        <button class="btn-primary">Get in Touch</button>
+                        <button class="btn-sec">Request Media Kit</button>
                     </div>
                 </div>
             </div>
